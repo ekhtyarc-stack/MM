@@ -1,0 +1,11 @@
+name: MM
+version: 1.1
+main: me.pushy.mm.MMPlugin
+api-version: '26.2'
+description: M|M mafia plugin
+commands:
+  mafia:
+    description: M|M mafia commands
+  mafiarod:
+    description: Get the mafia rod
+    aliases: [mafia-rod]

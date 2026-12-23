@@ -1,0 +1,17 @@
+# The only player allowed to use the commands and the rod
+owner: pushy_plans
+kit-command: "vexbot givekit %kit% %player%"
+# false = kit command is run by the console, true = run as pushy_plans (must be online)
+run-kit-as-owner: false
+kits:
+  diamond: mafiadia
+  gold: mafia_kit_upgraded
+  iron: mafiairon
+  nitric: mafia_notrim
+  cop: mafiacop
+respawn:
+  world: ""   # empty = main world
+  x: 11870
+  y: -58
+  z: 81563
+  every-death: true   # false = only the first death after the role is given
